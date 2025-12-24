@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "golbnametags",
+  "version": "${version}",
+  "name": "GolbNametags",
+  "description": "Enables rendering of your own nametag in third person view and removes opacity from all nametags for better visibility",
+  "authors": ["golb"],
+  "contact": {
+    "Discord": "g0lb1"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/golbnametags/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.golb.client.MainClient"
+    ],
+    "main": [
+      "net.golb.Main"
+    ]
+  },
+  "mixins": [
+    "golbnametags.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
